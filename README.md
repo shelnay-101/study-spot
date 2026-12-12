@@ -1,6 +1,6 @@
 # StudySpot
 
-Find a free study seat on campus. Plain HTML, CSS and JavaScript with Supabase for accounts and data, ready for GitHub and Vercel. No build step.
+Find a free study seat on campus. Plain HTML, CSS and JavaScript with Supabase for accounts and data, ready for GitHub and Vercel. Vite builds the site into `dist/`.
 
 Covers the Done cards on the Trello board:
 
@@ -35,9 +35,9 @@ studyspot/
 3. **No email confirmation:** Authentication > Providers > Email > turn "Confirm email" off. (`02_demo_features.sql` also auto-confirms new accounts as a backup.)
 4. **Roles:** every sign-up is a **student**. Only SQL can make an admin: run `supabase/04_separate_roles.sql` after editing your admin email in it. The header shows a Student or Admin badge so you always know which account you are in.
 5. **If admin cannot edit:** run `supabase/03_fix_admin.sql`, then log out and back in.
-6. **Run locally:** `npx serve .` then open the printed address.
+6. **Run locally:** `npm install`, then `npm run dev` and open the printed address.
 6. **GitHub:** `git init`, commit, push to a new repository.
-7. **Vercel:** Add New > Project > import the repository. Framework preset "Other", no build command. Deploy.
+7. **Vercel:** Add New > Project > import the repository. Vercel reads `vercel.json` (Vite, `npm run build`, output `dist`). Deploy.
 8. **Supabase URL settings:** Authentication > URL Configuration. Set Site URL to your Vercel address.
 
 ## Test checklist
